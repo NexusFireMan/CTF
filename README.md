@@ -6,6 +6,7 @@ Repositorio personal de writeups sobre máquinas y laboratorios de distintas pla
 
 - [Bug Bounty Labs](Bug%20Bounty%20Labs/README.md)
 - [Dockerlabs](Dockerlabs/README.md)
+- [Hack The Box](Hack%20The%20Box/README.md)
 - [HackMyVM](HackMyVM/README.md)
 - [The Hackers Labs](The%20Hackers%20Labs/README.md)
 - [Try Hack Me](Try%20Hack%20Me/README.md)
@@ -17,6 +18,7 @@ Repositorio personal de writeups sobre máquinas y laboratorios de distintas pla
 CTF/
 ├── Bug Bounty Labs/
 ├── Dockerlabs/
+├── Hack The Box/
 ├── HackMyVM/
 ├── The Hackers Labs/
 ├── Try Hack Me/
