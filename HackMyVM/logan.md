@@ -2,7 +2,7 @@
 Estado: Completado
 Plataforma: HackMyVM
 SO: Linux
-Dificultad: Fácil
+Dificultad: Media
 VectorInicial: Path Traversal + Log Poisoning
 ServicioInicial: HTTP
 PuertoInicial: 80

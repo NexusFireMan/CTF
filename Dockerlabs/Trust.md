@@ -43,7 +43,7 @@ Esto nos indica que tenemos 2 puertos abiertos:
 - 22: puerto para comunicaciones SSH
 - 80: puerto para servicios web
 
-Por el momento miraremos que hay en la web.
+Por el momento miraremos qué hay en la web.
 
 <img width="824" height="562" alt="Pasted image 20260204102833" src="https://github.com/user-attachments/assets/d9e065d0-72a1-459e-8d21-e202b34ec39f" />
 

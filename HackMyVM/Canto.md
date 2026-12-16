@@ -83,7 +83,7 @@ Solo encontramos 2 puertos abiertos, de los cuales son:
 - 22 para conexión por `ssh`
 - 80 para conexión `http` y servicio web
 
-Veamos que tenemos en la web.
+Veamos qué tenemos en la web.
 
 <img width="1316" height="359" alt="Pasted image 20260401094829" src="https://github.com/user-attachments/assets/a150fbb6-91d4-474f-a627-69ec0dcc89dd" />
 
@@ -143,7 +143,7 @@ Interesting Finding(s):
 [+] Elapsed time: 00:00:04
 ```
 
-No se han encontrado `plugins` vulnerables, pero si hemos encontrado un usuario, así que vamos a probar si este usuario tiene una contraseña débil.
+No se han encontrado `plugins` vulnerables, pero sí hemos encontrado un usuario, así que vamos a probar si este usuario tiene una contraseña débil.
 
 Al no encontrar nada ni con `wpscan` ni `hydra` atacando el puerto **ssh** es posible que nos encontremos con algo oculto, así que vamos a enumerar completamente `Wordpress` a ver si damos con algo.
 
@@ -236,7 +236,7 @@ Finished
 
 Ahora sí hemos encontrado el `plugin` en cuestión de esta máquina.
 
-Ahora veamos su versión y que vulnerabilidad podemos usar.
+Ahora veamos su versión y qué vulnerabilidad podemos usar.
 
 ```http
 http://10.0.11.19/wp-content/plugins/canto/readme.txt
@@ -302,7 +302,7 @@ Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...
 10.0.11.19 - - [01/Apr/2026 12:48:26] "GET /wp-admin/admin.php HTTP/1.1" 200 -
 ```
 
-Al mismo tiempo tenemos la conexión con la maquina desde `penelope`.
+Al mismo tiempo tenemos la conexión con la máquina desde `penelope`.
 
 ```bash
 www-data@canto:/var/www/html/wp-content/plugins/canto/includes/lib$ ls
@@ -378,7 +378,7 @@ Password:
 erik@canto:/var/wordpress/backups$ 
 ```
 
-Perfecto, ahora solo tenemos que ver la flag en el `home` de `erik` y ver que podemos hacer para ser **root**.
+Perfecto, ahora solo tenemos que ver la flag en el `home` de `erik` y ver qué podemos hacer para ser **root**.
 
 ```bash
 erik@canto:~$ sudo -l

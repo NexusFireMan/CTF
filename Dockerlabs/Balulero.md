@@ -64,7 +64,7 @@ Disponemos de dos puertos abiertos:
 - 22 para conexión `ssh`
 - 80 para conexión `http` vía web
 
-Veamos que tenemos en el puerto `80`.
+Veamos qué tenemos en el puerto `80`.
 
 A simple vista es una web para indicarnos las bondades de un gran perrito.
 
@@ -98,7 +98,7 @@ Finished
 ===============================================================
 ```
 
-Tenemos 2 ficheros `javascript` los cuales pueden ser interesantes, veamos que contienen.
+Tenemos 2 ficheros `javascript` los cuales pueden ser interesantes, veamos qué contienen.
 
 En el fichero `script.js` encontramos una anotación interesante.
 

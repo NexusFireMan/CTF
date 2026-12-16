@@ -107,7 +107,7 @@ Ahora vamos a por el puerto *5000* el cual tiene una web de perritos.
 
 <img width="528" height="487" alt="Pasted image 20260223162627" src="https://github.com/user-attachments/assets/be11ffe8-c1d7-4e33-87c3-67bc598921d8" />
 
-Vamos a registrarnos a ver que podemos encontrar.
+Vamos a registrarnos a ver qué podemos encontrar.
 
 Solo tenemos una página para añadir nuestras mascotas; esto da a pensar que puede tratarse de un XSS almacenado.
 

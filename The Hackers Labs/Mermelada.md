@@ -1,5 +1,5 @@
 ---
-Estado: En curso
+Estado: Completado
 Plataforma: The Hackers Labs
 SO: Linux
 Dificultad: Principiante
@@ -102,7 +102,7 @@ Obtenemos 2 puertos abiertos:
 - 22 para conexión `ssh`
 - 80 para conexión `http` para web
 
-Veamos que tipo de web nos encontramos.
+Veamos qué tipo de web nos encontramos.
 
 Nos encontramos con una web estática, pero tiene un formulario en la parte inferior para buscar ciudades que, al usarlo, nos arroja un error de no encontrar el destino.
 
@@ -533,7 +533,7 @@ Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-03-05 10:32:
 
 Parece que tenemos un ganador: nuestro usuario **debian** tiene una contraseña insegura.
 
-Vamos a conectarnos a ver que encontramos.
+Vamos a conectarnos a ver qué encontramos.
 
 ```bash
  ssh debian@$TARGET   
@@ -636,7 +636,7 @@ define( 'DB_HOST', 'localhost' );
 
 Parece que tenemos premio: un usuario **root** siempre es una buena noticia.
 
-Veamos la base de datos a ver si encontramos mas usuarios.
+Veamos la base de datos a ver si encontramos más usuarios.
 
 ```bash
 debian@debian:~$ mysql -u root -p      

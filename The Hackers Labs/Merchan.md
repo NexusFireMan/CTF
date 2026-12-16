@@ -63,10 +63,10 @@ Host Exposure Summary
 ```
 
 Solo vemos dos puertos abiertos:
-- 22 para conexión por **SHH**
+- 22 para conexión por **SSH**
 - 80 para servicio web mediante *apache*
 
-Veamos que tenemos en la web.
+Veamos qué tenemos en la web.
 
 Al intentar entrar por la **IP** nos redirige al dominio `http://merchan.thl/` así que tendremos que añadirlo a nuestro `/etc/hosts`
 
@@ -88,7 +88,7 @@ Al intentar entrar por la **IP** nos redirige al dominio `http://merchan.thl/` a
 ───────┴─────────────────────────────────────────────────────────────────────────
 ```
 
-Ahora si podemos ver la web desde el navegador, pero nos encontramos con una tienda en la que no podemos interactuar.
+Ahora sí podemos ver la web desde el navegador, pero nos encontramos con una tienda en la que no podemos interactuar.
 
 <img width="1255" height="914" alt="Pasted image 20260406131637" src="https://github.com/user-attachments/assets/ca85c6b4-0f16-4d88-92f1-f6f9483195b1" />
 
@@ -123,15 +123,15 @@ Finished
 ===============================================================
 ```
 
-Aquí tenemos algo interesante, un fichero llamado `secret.js` el cual seguramente tenga contenido interesante, así que vamos a ver que tiene esto.
+Aquí tenemos algo interesante, un fichero llamado `secret.js` el cual seguramente tenga contenido interesante, así que vamos a ver qué tiene esto.
 
 ```javascript
 function _0x19d3(){const _0x50f1a5=['appendChild','50BStDNV','createElement','1361605pdgKJX','innerText','284919wzilbs','11404485PwogyM','Haga\x20click\x20aqui','6fFDGab','4552444dWFnDv','body','4077605wHRazv','13116lpfaiO','href','6107952pEokeM'];_0x19d3=function(){return _0x50f1a5;};return _0x19d3();}(function(_0x238b54,_0x3b3052){const _0x9c06b6=_0x4b23,_0x16cfda=_0x238b54();while(!![]){try{const _0x304693=parseInt(_0x9c06b6(0x17e))/0x1+parseInt(_0x9c06b6(0x17a))/0x2*(-parseInt(_0x9c06b6(0x176))/0x3)+-parseInt(_0x9c06b6(0x173))/0x4+parseInt(_0x9c06b6(0x17c))/0x5+parseInt(_0x9c06b6(0x172))/0x6*(-parseInt(_0x9c06b6(0x175))/0x7)+parseInt(_0x9c06b6(0x178))/0x8+parseInt(_0x9c06b6(0x17f))/0x9;if(_0x304693===_0x3b3052)break;else _0x16cfda['push'](_0x16cfda['shift']());}catch(_0x52fac1){_0x16cfda['push'](_0x16cfda['shift']());}}}(_0x19d3,0xb90d5));function _0x4b23(_0x3b3f16,_0x489a45){const _0x19d34a=_0x19d3();return _0x4b23=function(_0x4b230b,_0x40eb5b){_0x4b230b=_0x4b230b-0x171;let _0x2e0997=_0x19d34a[_0x4b230b];return _0x2e0997;},_0x4b23(_0x3b3f16,_0x489a45);}function createLink(){const _0xd35862=_0x4b23,_0x398463='2e81eb4e952a3268babddecad2a4ec1e.php',_0x199a7f=document[_0xd35862(0x17b)]('a');_0x199a7f[_0xd35862(0x17d)]=_0xd35862(0x171),_0x199a7f[_0xd35862(0x177)]=_0x398463,document[_0xd35862(0x174)][_0xd35862(0x179)](_0x199a7f);}createLink();
 ```
 
-El contenido de este fichero esta **ofuscado** así que tendremos que volverlo a texto legible.
+El contenido de este fichero está **ofuscado** así que tendremos que volverlo a texto legible.
 
-Si usamos alguna web de tipo [Beautifer](https://beautifier.io/) para ver el código ordenado veremos lo siguiente:
+Si usamos alguna web de tipo [Beautifier](https://beautifier.io/) para ver el código ordenado veremos lo siguiente:
 
 ```javascript
 function _0x19d3() {
@@ -265,7 +265,7 @@ function createLink() {
 }
 ```
 
-Podemos ver que se crea un botón con el cual se llevara a un `.php` que es posible que sea un *payload* para un *webshell* ponemos la url a ver si tenemos suerte.
+Podemos ver que se crea un botón con el cual se llevará a un `.php` que es posible que sea un *payload* para un *webshell* ponemos la url a ver si tenemos suerte.
 
 ```http
 http://merchan.thl/2e81eb4e952a3268babddecad2a4ec1e.php
@@ -420,7 +420,7 @@ julia@10.0.11.20's password:
 linpeas.sh
 ```
 
-Una vez subido al sistema lo ejecutamos y esperamos a ver que nos ofrece.
+Una vez subido al sistema lo ejecutamos y esperamos a ver qué nos ofrece.
 
 ```bash
 julia@Thehackerslabs-merchan:~$ /tmp/linpeas.sh 
@@ -542,6 +542,6 @@ bash-5.2#
 
 Con esto daríamos por terminado el laboratorio.
 
-Ha sido muy interesante como hemos tenido que encontrar un `javascript` ofuscado, sacar algo en claro de el y obtener datos desde `curl` para saltarnos una limitación del servidor.
+Ha sido muy interesante cómo hemos tenido que encontrar un `javascript` ofuscado, sacar algo en claro de él y obtener datos desde `curl` para saltarnos una limitación del servidor.
 
 Una vez conectados el usar `apt` para escalar privilegios ha sido una sorpresa, pero muy interesante.

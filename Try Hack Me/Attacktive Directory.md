@@ -233,7 +233,7 @@ ori
 ROBIN
 ```
 
-Usaremos esta lista para ver que usuarios tienen la debilidad de AS-REP Roasting, que gira en torno a tener deshabilitada la preautenticación Kerberos, lo que permite pedir el ticket **sin contraseña** y luego crackearlo offline.
+Usaremos esta lista para ver qué usuarios tienen la debilidad de AS-REP Roasting, que gira en torno a tener deshabilitada la preautenticación Kerberos, lo que permite pedir el ticket **sin contraseña** y luego crackearlo offline.
 
 ```bash
     python3 ../Repos/impacket/examples/GetNPUsers.py -no-pass -request -usersfile user.txt -dc-ip $TARGET spookysec.local/
@@ -348,7 +348,7 @@ Unable to connect with SMB1 -- no workgroup available
 
 Con **smbclient** vemos el listado de recursos compartidos que tiene el servidor y comprobamos que tenemos acceso a `backup`.
 
-Veamos que hay dentro.
+Veamos qué hay dentro.
 
 ```bash
  smbclient //$TARGET/backup/ -U svc-admin%management2005 
@@ -378,7 +378,7 @@ backup@spookysec.local:backup2517860
 
 Con este nuevo usuario tendremos acceso a más contenido del servidor, ya que por su nombre podemos intuir que nos dará acceso a copias de seguridad de bastante información y usuarios.
 
-Veamos que podemos encontrar.
+Veamos qué podemos encontrar.
 
 Para este fin usaremos `impacket-secretsdump` el cual nos permitirá obtener el contenido de `NTDS.DIT`
 

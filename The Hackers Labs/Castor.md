@@ -78,7 +78,7 @@ Tenemos 2 puertos abiertos:
 - 22 para conexión *SSH*
 - 80  para *HTTP* web
 
-Con estos indicios empezaremos por ver que hay en la web.
+Con estos indicios empezaremos por ver qué hay en la web.
 
 A primera vista no encontramos nada, solo una web estática sobre madera con un formulario de contacto que no funciona. Al ver el código de la web mediante `CTRL+U` no encontramos nada de interés salvo un `js` que contiene una línea sin más.
 
@@ -129,7 +129,7 @@ xml not provided
 
 Probaremos con **Burp Suite** para interceptar las peticiones y así poder enviar contenido `XML` y ver sus respuestas.
 
-Empecemos con algo simple y veamos que ocurre.
+Empecemos con algo simple y veamos qué ocurre.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -226,7 +226,7 @@ user.txt
 castorcin@TheHackersLabs-Castor:~$ 
 ```
 
-Ahora queda la fase de escalado de privilegios, a ver que encontramos.
+Ahora queda la fase de escalado de privilegios, a ver qué encontramos.
 
 ```bash
 castorcin@TheHackersLabs-Castor:~$ sudo -l

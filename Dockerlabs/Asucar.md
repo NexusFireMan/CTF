@@ -50,7 +50,7 @@ Vemos que tenemos 2 puertos abiertos:
 * Puerto 22 para conexiones por SSH
 * Puerto 80 de servicio web
 
-Empecemos por la web a ver que tenemos.
+Empecemos por la web a ver qué tenemos.
 
 <img width="1797" height="826" alt="Pasted image 20260211161159" src="https://github.com/user-attachments/assets/9d649832-8f02-4d82-8aa3-2d7df3d445b6" />
 
@@ -283,7 +283,7 @@ curiosito@988e23ca99ad:~$ find / -perm 4000 2>/dev/null
 
 Intentamos la búsqueda de binarios con *suid* sin resultados.
 
-Pero viendo que podemos ejecutar ***puttygen*** como **root** podremos creamos unas credenciales para conectarnos por *ssh* y así tener acceso al **root**.
+Pero viendo que podemos ejecutar ***puttygen*** como **root** podremos crear unas credenciales para conectarnos por *ssh* y así tener acceso al **root**.
 
 Primero generamos una clave privada.
 
