@@ -100,7 +100,7 @@ sudo nano /etc/hosts
 
 ```txt
 127.0.0.1       localhost
-127.0.1.1       jd-sec.intracof.local   jd-sec
+127.0.1.1       kali.local   kali
 
 # The following lines are desirable for IPv6 capable hosts
 ::1     localhost ip6-localhost ip6-loopback
@@ -144,7 +144,7 @@ Pero para que funcione tenemos que añadir al fichero `/etc/hosts` este subdomin
 
 ```txt
 127.0.0.1       localhost
-127.0.1.1       jd-sec.intracof.local   jd-sec
+127.0.1.1       kali.local   kali
 
 # The following lines are desirable for IPv6 capable hosts
 ::1     localhost ip6-localhost ip6-loopback

@@ -178,7 +178,7 @@ Añadamos este dominio a nuestro `/etc/hosts`.
        │ File: /etc/hosts
 ───────┼─────────────────────────────────────────────────────────────────────────
    1   │ 127.0.0.1   localhost
-   2   │ 127.0.1.1   jd-sec.intracof.local   jd-sec
+   2   │ 127.0.1.1   kali.local   kali
    3   │ 
    4   │ # The following lines are desirable for IPv6 capable hosts
    5   │ ::1     localhost ip6-localhost ip6-loopback
