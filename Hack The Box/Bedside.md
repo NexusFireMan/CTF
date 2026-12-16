@@ -9,7 +9,18 @@ PuertoInicial: 80
 Credenciales: developer / clave privada Ed25519 obtenida por path traversal en esm.sh/x
 Usuarios: datawrangler (contenedor), developer (host), root
 Privesc: Checkpoint PyTorch malicioso en /datastore compartido + trainer MONAI ejecutable mediante sudo
-Tecnicas: Enumeración de virtual hosts, subida de archivos, deserialización pickle, RCE, enumeración de contenedor, path traversal, lectura arbitraria de archivos, robo de clave SSH, abuso de volumen Docker compartido, checkpoint PyTorch malicioso, SUID
+Tecnicas:
+  - Enumeración de virtual hosts
+  - subida de archivos
+  - deserialización pickle
+  - RCE
+  - enumeración de contenedor
+  - path traversal
+  - lectura arbitraria de archivos
+  - robo de clave SSH
+  - abuso de volumen Docker compartido
+  - checkpoint PyTorch malicioso
+  - SUID
 Herramientas: gomap, ffuf, curl, Python, pdfminer.six, SSH, PyTorch, MONAI
 Fecha: 2026-10-22
 ---

@@ -9,7 +9,13 @@ PuertoInicial: 80
 Credenciales: j.matthew@nexus.htb / N27xh!!2ucY04; jones / y27xb3ha!!74GbR
 Usuarios: www-data, jones, root
 Privesc: Directory traversal en el sincronizador de plantillas de Gitea ejecutado como root
-Tecnicas: Enumeración de vhosts, análisis de historial Git, subida arbitraria de PHP, reutilización de credenciales, objetos Git manipulados, systemd timer
+Tecnicas:
+  - Enumeración de vhosts
+  - análisis de historial Git
+  - subida arbitraria de PHP
+  - reutilización de credenciales
+  - objetos Git manipulados
+  - systemd timer
 Herramientas: gomap 2.5.0, ffuf, curl, Git, Python, Paramiko, SSH
 Fecha: 2026-10-15
 ---

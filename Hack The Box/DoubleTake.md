@@ -6,7 +6,11 @@ Dificultad: Easy
 VectorInicial: CVE-2026-123158 (OpenSSH + musl)
 ServicioInicial: SSH 22/TCP
 Privesc: CVE-2026-41567 (Docker archive API → xz como host root)
-Tecnicas: SSH password bypass, Firefox credential recovery, HTTP Basic Auth, Docker escape
+Tecnicas:
+  - SSH password bypass
+  - Firefox credential recovery
+  - HTTP Basic Auth
+  - Docker escape
 Herramientas: gomap 2.6.0, Python Paramiko, curl, gcc, tar, xz
 Fecha: 2026-11-30
 ---

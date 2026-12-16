@@ -8,7 +8,22 @@ ServicioInicial: SMB, LDAP y WinRM
 PuertoInicial: 445
 Usuarios: j.arbuckle, l.wilson, l.wilson_adm, Administrator
 Privesc: ForceChangePassword, AddSelf, RBCD sobre RODC, Kerb-Key-List
-Tecnicas: GoMap, LDAP, SYSVOL, scriptPath, logon script, ForceChangePassword, RODC, RBCD, S4U2Proxy, Chisel, VSS, Mimikatz, RODC Golden Ticket, Kerb-Key-List, Pass-the-Hash
+Tecnicas:
+  - GoMap
+  - LDAP
+  - SYSVOL
+  - scriptPath
+  - logon script
+  - ForceChangePassword
+  - RODC
+  - RBCD
+  - S4U2Proxy
+  - Chisel
+  - VSS
+  - Mimikatz
+  - RODC Golden Ticket
+  - Kerb-Key-List
+  - Pass-the-Hash
 Herramientas: gomap 2.4.8, NetExec 1.5.1, Impacket 0.13.1, ldapsearch, smbclient, Chisel 1.13.0, Mimikatz 2.2.0, Rubeus 2.3.3
 Fecha: 2026-11-07
 ---

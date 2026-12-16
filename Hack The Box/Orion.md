@@ -9,7 +9,13 @@ PuertoInicial: 80
 Credenciales: root MySQL en .env; contraseña reutilizada de adam obtenida al crackear el hash
 Usuarios: www-data, adam, root
 Privesc: GNU inetutils telnetd CVE-2026-24061
-Tecnicas: Enumeración TCP, RCE en Craft CMS, lectura de .env, hash bcrypt, reutilización de contraseña, bypass de autenticación Telnet
+Tecnicas:
+  - Enumeración TCP
+  - RCE en Craft CMS
+  - lectura de .env
+  - hash bcrypt
+  - reutilización de contraseña
+  - bypass de autenticación Telnet
 Herramientas: gomap 2.4.9, curl, Metasploit, netcat, MySQL, John the Ripper, SSH, telnet
 Fecha: 2026-10-09
 ---

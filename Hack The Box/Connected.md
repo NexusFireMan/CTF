@@ -8,7 +8,16 @@ ServicioInicial: FreePBX 16.0.40.7
 PuertoInicial: 80
 Usuario: asterisk
 Privesc: Inyección de comandos en parámetros de sysadmin_manager ejecutado por incrond
-Tecnicas: GoMap, fingerprinting, stacked SQLi, creación de administrador, path traversal, arbitrary file upload, webshell, incrond, command injection
+Tecnicas:
+  - GoMap
+  - fingerprinting
+  - stacked SQLi
+  - creación de administrador
+  - path traversal
+  - arbitrary file upload
+  - webshell
+  - incrond
+  - command injection
 Herramientas: gomap 2.6.0, curl, Python, requests
 Fecha: 2026-11-05
 ---

@@ -9,7 +9,17 @@ PuertoInicial: 443
 Credenciales: walter:JbhHDAEgXvri3! (base de datos y SSH); reutilizada en el servicio OCR
 Usuarios: admin, walter, jake
 Privesc: Servicio OCR interno ejecutado como root con escritura de ficheros en su docroot
-Tecnicas: enumeración WordPress, nonce público, XSS almacenado, robo de sesión de bot, creación de administrador, editor de temas, AES-GCM con clave embebida, reutilización de contraseñas, PHP built-in server, webshell
+Tecnicas:
+  - enumeración WordPress
+  - nonce público
+  - XSS almacenado
+  - robo de sesión de bot
+  - creación de administrador
+  - editor de temas
+  - AES-GCM con clave embebida
+  - reutilización de contraseñas
+  - PHP built-in server
+  - webshell
 Herramientas: gomap 2.5.0, curl, python3, cryptography, Pillow, ssh, sqlite3
 Fecha: 2026-10-28
 ---
