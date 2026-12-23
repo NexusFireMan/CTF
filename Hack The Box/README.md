@@ -6,6 +6,7 @@ Solo máquinas retiradas y de Starting Point, sin flags.
 - [Bedside](Bedside.md)
 - [Cap](Cap.md)
 - [Connected](Connected.md)
+- [DarkTrust](DarkTrust.md)
 - [DoubleTake](DoubleTake.md)
 - [FireFlow](FireFlow.md)
 - [Garfield](Garfield.md)
